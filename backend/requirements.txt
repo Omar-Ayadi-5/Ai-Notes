@@ -52,7 +52,7 @@ jiter==0.19.0
     # via openai
 motor==3.7.1
     # via -r requirements.in
-openai==3.59.0
+openai==3.60.0
     # via -r requirements.in
 opentelemetry-api==1.45.2
     # via fastapi
